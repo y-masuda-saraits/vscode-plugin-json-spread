@@ -1,71 +1,75 @@
-# json-spread README
+# Jsonspread
 
-This is the README for your extension "json-spread". After writing up a brief description, we recommend including the following sections.
+A VS Code extension that displays and edits JSON arrays of objects in a spreadsheet-like interface.
+
+## Overview
+
+Jsonspread transforms JSON arrays into an intuitive spreadsheet view, making it easy to visualize and edit structured data directly within VS Code.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+### 📊 Spreadsheet View
+- Display JSON arrays of objects in a familiar spreadsheet layout
+- Each object becomes a row, properties become columns
 
-For example if there is an image subfolder under your extension project workspace:
+### ✏️ Cell Editing
+- **Single cell editing**: Click any cell to edit its content
+- **Multi-cell selection**: 
+  - Shift + Click to select a range
+  - Click and drag to select multiple cells
+- **Batch editing**: Edit multiple selected cells at once
 
-\!\[feature X\]\(images/feature-x.png\)
+### 🔄 Sorting
+- Sort data by single or multiple columns
+- Support for ascending/descending sort order
+- Multi-key sorting for complex data organization
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+### ➕➖ Row & Column Operations
+- **Insert**: Add new rows or columns at any position
+- **Delete**: Remove unwanted rows or columns
+- **Move**: Reorder rows and columns via drag-and-drop
+- **Replace**: Swap content between cells or ranges
+
+### 🔍 Filtering
+- Filter rows based on cell content
+- Show/hide data matching specific criteria
+- Quick search across all columns
+
+## Use Cases
+
+- Edit configuration files with array data
+- Manage JSON datasets
+- Quick data manipulation without external tools
+- Review and modify API response data
+
+## Installation
+
+```bash
+# Search for "Jsonspread" in VS Code Extensions
+# Or install via command line
+code --install-extension jsonspread
+```
+
+## Usage
+
+1. Open a JSON file containing an array of objects
+2. Right-click in the editor and select "Open with Jsonspread"
+3. Edit your data in the spreadsheet view
+4. Changes are automatically synced back to JSON
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- VS Code 1.80.0 or higher
+- JSON files with array structure: `[{...}, {...}, ...]`
 
-## Extension Settings
+## Contributing
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+Contributions are welcome! Please feel free to submit issues and pull requests.
 
-For example:
+## License
 
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+MIT
 
 ---
 
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+**Note**: This extension works best with well-formatted JSON files containing arrays of objects with consistent properties.
